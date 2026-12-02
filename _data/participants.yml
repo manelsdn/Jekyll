@@ -1,0 +1,11 @@
+- name: "Thomas Girard"
+  status: "Doctorant"
+  organization: "Laboratoire LIRIS"
+
+- name: "Ines Hadad"
+  status: "Doctorante"
+  organization: "Laboratoire LIRIS"
+
+- name: "Manel Saadane"
+  status: "Etudiante M2 CIM - DA"
+  organization: "ICOM - Université Lumière Lyon 2"
